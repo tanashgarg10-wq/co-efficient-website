@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1793410323784,
+      "tag": "0000_big_bloodstorm",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1794818366419,
+      "tag": "0001_boring_thing",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1794822085690,
+      "tag": "0002_breezy_micromax",
+      "breakpoints": true
+    }
+  ]
+}
